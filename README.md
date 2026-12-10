@@ -2,6 +2,8 @@
 
 A static, browser-based academic mini project that accepts student marks, calculates totals and percentages, assigns grades, and identifies the class topper.
 
+Website Link - https://resultdesk-exam.netlify.app/
+
 ## Run locally
 1. Extract the ZIP and keep `index.html`, `style.css` and `app.js` in the same folder.
 2. Open `index.html` in a modern browser. Alternatively, run `python -m http.server 8000` in the project directory and open `http://localhost:8000`.
