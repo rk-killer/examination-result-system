@@ -24,12 +24,7 @@ Five subjects, 100 marks each; integer marks only. Pass requires 40 in every sub
 - `test.js` — Node.js logic tests, run with `node test.js` (no installation needed)
 - `screenshots/` — actual browser captures of the prototype
 
-## Publish on GitHub Pages
-1. Sign in at https://github.com and create a public repository named `examination-result-system`.
-2. Choose Add file > Upload files. Upload the extracted files and screenshots folder (not the ZIP itself). Keep `index.html` at the repository root. Commit changes.
-3. Open Settings > Pages. Select Deploy from a branch, `main`, `/ (root)`, and Save.
-4. After deployment, use the URL shown in Pages. Typical URL: `https://YOUR-USERNAME.github.io/examination-result-system/`.
-5. Share the repository link `https://github.com/YOUR-USERNAME/examination-result-system` with your teacher along with the live link if requested.
+
 
 ## Limitations and privacy
 This is a single-browser prototype, not a shared production system. Storage may be unavailable in private browsing or after clearing site data; no login, server database or official grading integration is provided. Use fictional data in a public demonstration; do not commit real student records. CSV export is a snapshot, not a restore feature.
