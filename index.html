@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ResultDesk | Examination Result Processing System</title>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand"><div class="logo">R<span>+</span></div><div><strong>ResultDesk</strong><small>ACADEMIC RESULTS</small></div></div><div class="top-right"><span class="dot"></span> Local workspace <span class="divider">|</span> Mini project</div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">EXAMINATION MANAGEMENT / OVERVIEW</p><h1>Examination Result<br class="mobile-break"> Processing System</h1><p class="subtitle">Enter marks, calculate results, assign grades and identify the class topper.</p></div><button id="demo" class="btn secondary" type="button">+ Load sample data</button></section>
+<section class="stats" aria-label="Class summary">
+<article class="stat"><span class="stat-label">TOTAL STUDENTS</span><strong id="count">0</strong><small>Registered records</small></article>
+<article class="stat"><span class="stat-label">PASS RATE</span><strong id="passRate">0%</strong><small id="passDetail">0 passed / 0 failed</small></article>
+<article class="stat"><span class="stat-label">CLASS AVERAGE</span><strong id="average">0%</strong><small>Across all students</small></article>
+<article class="stat topper"><span class="stat-label">CLASS TOPPER</span><strong id="topper">—</strong><small id="topperDetail">No eligible student yet</small></article>
+</section>
+<div class="workspace">
+<section class="panel entry"><div class="panel-heading"><div><p class="eyebrow">01 / INPUT</p><h2 id="formTitle">Add student</h2><p>Each subject is marked out of 100.</p></div><span class="tag">5 SUBJECTS</span></div>
+<form id="studentForm"><div class="fields"><label>Roll number<input id="roll" placeholder="e.g. 101" required maxlength="30"></label><label>Student name<input id="name" placeholder="e.g. Ananya Sen" required maxlength="60"></label></div><div class="marks-title">SUBJECT MARKS <span>0–100 each</span></div><div id="subjects" class="marks"></div><div class="preview"><div><span>Preview total</span><strong id="previewTotal">0 / 500</strong></div><div><span>Percentage</span><strong id="previewPct">0.00%</strong></div><div><span>Grade / Result</span><strong id="previewGrade">—</strong></div></div><p id="formMessage" class="message" role="status" aria-live="polite"></p><div class="actions"><button class="btn primary" id="save" type="submit">Calculate &amp; save</button><button class="btn secondary" id="reset" type="button">Clear</button></div></form>
+</section>
+<section class="panel policy"><div class="panel-heading"><div><p class="eyebrow">02 / RULES</p><h2>Grading scale</h2><p>Prototype grading policy</p></div></div><div class="grade-list"><div><span class="grade aplus">A+</span><span>90–100%</span><b>Outstanding</b></div><div><span class="grade a">A</span><span>80–&lt;90%</span><b>Excellent</b></div><div><span class="grade b">B</span><span>70–&lt;80%</span><b>Very good</b></div><div><span class="grade c">C</span><span>60–&lt;70%</span><b>Good</b></div><div><span class="grade d">D</span><span>50–&lt;60%</span><b>Fair</b></div><div><span class="grade e">E</span><span>40–&lt;50%</span><b>Pass</b></div><div><span class="grade f">F</span><span>Any mark &lt;40</span><b>Fail</b></div></div><div class="rule-note"><strong>Pass &amp; ranking rule</strong><p>A student must score at least 40 in every subject. Only passing students receive ranks. Equal totals share a rank and may share the topper position.</p></div></section>
+</div>
+<section class="panel records"><div class="panel-heading record-heading"><div><p class="eyebrow">03 / OUTPUT</p><h2>Class result sheet</h2><p>Review, edit, delete or export saved results.</p></div><div class="table-actions"><input id="search" type="search" aria-label="Search students" placeholder="Search name or roll…"><button class="btn secondary" id="export" type="button">↓ Export CSV</button><button class="btn danger" id="clearAll" type="button">Clear all</button></div></div><div class="table-scroll"><table><thead><tr><th>Rank</th><th>Student / Roll</th><th title="Mathematics">Math</th><th title="Physics">Physics</th><th title="Computer Science">CS</th><th title="English">English</th><th title="Electronics">Elec.</th><th>Total / 500</th><th>Percent</th><th>Grade</th><th>Status</th><th>Actions</th></tr></thead><tbody id="resultBody"></tbody></table></div><div class="table-footer"><span id="shown">0 records</span><span>Data saved in this browser only.</span></div></section>
+<footer><span>RESULTDESK / EXAMINATION RESULT PROCESSING SYSTEM</span><span>HTML · CSS · JavaScript</span></footer>
+</main>
+</body></html>
